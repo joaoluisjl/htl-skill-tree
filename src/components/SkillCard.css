@@ -1,0 +1,45 @@
+.card {
+  width: 160px;
+  padding: 16px 14px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--color-gold);
+  cursor: pointer;
+  position: relative;
+  clip-path: polygon(
+    12px 0%, calc(100% - 12px) 0%,
+    100% 12px, 100% calc(100% - 12px),
+    calc(100% - 12px) 100%, 12px 100%,
+    0% calc(100% - 12px), 0% 12px
+  );
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.card:hover {
+  background: #1e1e32;
+  transform: scale(1.05);
+  border-color: var(--color-orange);
+}
+
+.card-icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.card-title {
+  font-family: var(--font-label);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 9px;
+  background: var(--color-red);
+  color: white;
+  padding: 2px 5px;
+}

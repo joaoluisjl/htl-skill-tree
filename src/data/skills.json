@@ -1,0 +1,86 @@
+{
+  "settings": {
+    "treeTitle": "HTL Informatics Competency Map",
+    "layoutDirection": "TB"
+  },
+  "skills": [
+    {
+      "id": "html_css",
+      "title": "HTML & CSS",
+      "icon": "🌐",
+      "year": 1,
+      "description": "The **building blocks** of the web.\n\n* HTML structure and semantic markup\n* Styling with CSS and the box model\n* Responsive design with Flexbox and Grid"
+    },
+    {
+      "id": "csharp_basics",
+      "title": "C# Basics",
+      "icon": "💻",
+      "year": 1,
+      "description": "Syntax and control structures in C#.\n\n* Variables and data types\n* Loops and conditionals\n* Methods and functions"
+    },
+    {
+      "id": "blender_mod",
+      "title": "3D Modeling",
+      "icon": "🎲",
+      "year": 1,
+      "description": "Creation of **3D assets** using Blender.\n\n* Mesh modeling basics\n* UV unwrapping and texturing\n* Exporting for game engines"
+    },
+    {
+      "id": "js_basics",
+      "title": "JavaScript",
+      "icon": "⚡",
+      "year": 2,
+      "prerequisites": ["html_css"],
+      "description": "**Dynamic programming** for the web.\n\n* DOM manipulation\n* Events and callbacks\n* Modern ES6+ syntax"
+    },
+    {
+      "id": "csharp_oop",
+      "title": "C# OOP",
+      "icon": "🔷",
+      "year": 2,
+      "prerequisites": ["csharp_basics"],
+      "description": "**Object-Oriented Programming** in C#.\n\n* Classes and objects\n* Inheritance and polymorphism\n* Interfaces and abstract classes"
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "icon": "🗄️",
+      "year": 2,
+      "prerequisites": ["csharp_basics"],
+      "description": "**Data persistence** and SQL queries.\n\n* SQL fundamentals\n* Entity relationships\n* CRUD operations with C#"
+    },
+    {
+      "id": "react_basics",
+      "title": "React",
+      "icon": "⚛️",
+      "year": 3,
+      "prerequisites": ["js_basics"],
+      "description": "Building **modern UIs** with React.\n\n* Components and props\n* State management with hooks\n* React Router for navigation"
+    },
+    {
+      "id": "unity_basics",
+      "title": "Unity Engine",
+      "icon": "🎮",
+      "year": 3,
+      "prerequisites": ["csharp_oop"],
+      "description": "**Game development** fundamentals with Unity.\n\n* Scene and object management\n* Physics and collision\n* Scripting with C#"
+    },
+    {
+      "id": "vare_proj",
+      "title": "VARE Project",
+      "icon": "🥽",
+      "year": 4,
+      "prerequisites": ["unity_basics", "blender_mod"],
+      "description": "The **VARE** capstone project — virtual and augmented reality.\n\nStudents build an immersive experience using:\n* **Unity** as the engine\n* Custom **3D assets** from Blender\n* **C#** scripting for interactions\n\nWatch the video below for inspiration.",
+      "yt_links": ["https://www.youtube.com/watch?v=oRnvRJqgaGQ"]
+    },
+    {
+      "id": "fullstack",
+      "title": "Full Stack App",
+      "icon": "🚀",
+      "year": 4,
+      "prerequisites": ["react_basics", "databases"],
+      "description": "A **complete web application** from frontend to database.\n\n* React frontend\n* C# ASP.NET backend\n* SQL database integration"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+/* ── Forma base do nó  */
+.skill-node {
+  width: 210px;
+  height: 88px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--color-gold);
+  cursor: pointer;
+  position: relative;
+
+
+  clip-path: polygon(
+    14px 0%,   calc(100% - 14px) 0%,
+    100% 14px, 100% calc(100% - 14px),
+    calc(100% - 14px) 100%, 14px 100%,
+    0% calc(100% - 14px), 0% 14px
+  );
+
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+
+.skill-node::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(245, 197, 24, 0.07) 0%,
+    transparent 45%
+  );
+  pointer-events: none;
+}
+
+/* ── Estado: hover  */
+.skill-node--hovered {
+  border-color: var(--color-orange);
+  background: #1e1e32;
+  transform: scale(1.04);
+  box-shadow:
+    0 0 18px rgba(245, 197, 24, 0.35),
+    inset 0 0 18px rgba(245, 197, 24, 0.04);
+}
+
+/* ── Interior do nó*/
+.skill-node-inner {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 16px;
+  gap: 12px;
+}
+
+.skill-node-icon {
+  font-size: 26px;
+  flex-shrink: 0;
+  line-height: 1;
+  filter: drop-shadow(0 0 5px rgba(245, 197, 24, 0.5));
+}
+
+.skill-node-info {
+  flex: 1;
+  overflow: hidden;
+}
+
+.skill-node-title {
+  font-family: var(--font-label);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.skill-node-meta {
+  font-family: var(--font-body);
+  font-size: 11px;
+  color: var(--color-muted);
+  margin-top: 3px;
+}
+
+
+.skill-node-badge {
+  font-size: 9px;
+  background: var(--color-red);
+  color: white;
+  padding: 2px 6px;
+  flex-shrink: 0;
+ 
+  clip-path: polygon(
+    4px 0%, calc(100% - 4px) 0%,
+    100% 4px, 100% calc(100% - 4px),
+    calc(100% - 4px) 100%, 4px 100%,
+    0% calc(100% - 4px), 0% 4px
+  );
+}
+
+
+.skill-node-tooltip {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bg-primary);
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+  font-family: var(--font-label);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 999;
+ 
+  clip-path: polygon(
+    6px 0%, calc(100% - 6px) 0%,
+    100% 6px, 100% calc(100% - 6px),
+    calc(100% - 6px) 100%, 6px 100%,
+    0% calc(100% - 6px), 0% 6px
+  );
+}
+
+
+.skill-handle {
+  width: 10px !important;
+  height: 10px !important;
+  background: var(--color-gold) !important;
+  border: 2px solid var(--bg-primary) !important;
+}
